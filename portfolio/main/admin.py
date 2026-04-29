@@ -1,6 +1,6 @@
 from django.contrib import admin
-from django.contrib import admin
-from .models import Project
+from .models import Project,Skill
 
 admin.site.register(Project)
-# Register your models here.
+admin.site.register(Skill)
+
